@@ -1,0 +1,426 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0f5">
+
+    <title>Operation Palak | J.A.R.V.I.S.</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- WEBSITE BACKGROUND MUSIC -->
+    <audio id="birthdayMusic" loop>
+        <source src="assets/music/website.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="finaleMusic" preload="auto"><source src="assets/music/birthday.mp3" type="audio/mpeg"></audio>
+
+    <!-- ==================================
+         ACT 1: JARVIS SYSTEM ACTIVATION
+    =================================== -->
+
+    <main id="welcomeScreen" class="welcome-screen">
+
+        <header class="hud-header">
+            <div class="hud-brand">
+                RITESH INDUSTRIES
+                <span>PERSONAL AI SYSTEM</span>
+            </div>
+
+            <div class="hud-version">
+                J.A.R.V.I.S. SYSTEM v3.0
+            </div>
+        </header>
+
+        <div class="system-status">
+            <span class="status-dot"></span>
+            ALL SYSTEMS ONLINE
+        </div>
+
+        <div class="reactor-container">
+            <div class="reactor-ring ring-one"></div>
+            <div class="reactor-ring ring-two"></div>
+            <div class="reactor-ring ring-three"></div>
+            <div class="reactor-core"></div>
+        </div>
+
+        <section class="welcome-content">
+
+            <p class="system-label">PERSONAL MESSAGE PROTOCOL</p>
+
+            <h1>J.A.R.V.I.S.</h1>
+
+            <p class="welcome-subtitle">
+                Just A Rather Very Intelligent System
+            </p>
+
+            <div class="welcome-message">
+                <p>A SPECIAL OCCASION HAS BEEN DETECTED</p>
+
+                <h2>Welcome, Palak.</h2>
+
+                <p>
+                    A very special surprise is waiting for you.
+                    Are you ready to begin?
+                </p>
+            </div>
+
+            <button id="startButton" class="start-button">
+                START EXPERIENCE
+            </button>
+
+            <p class="security-note">
+                AUTHORIZED USER ONLY â€¢ BIRTHDAY PROTOCOL
+            </p>
+
+        </section>
+
+        <footer class="hud-footer">
+            <span>OPERATION: PALAK</span>
+            <span>MADE WITH LOVE BY RITESH</span>
+        </footer>
+
+    </main>
+
+
+    <!-- ==================================
+         ACT 2: MEMORY EXPERIENCE
+    =================================== -->
+
+    <section id="memoryGallery" class="gallery-section" hidden>
+
+        <!-- FLOATING HEARTS -->
+        <div class="floating-hearts" aria-hidden="true">
+            <span>â™¥</span>
+            <span>â™¡</span>
+            <span>â™¥</span>
+            <span>â™¡</span>
+            <span>â™¥</span>
+            <span>â™¡</span>
+            <span>â™¥</span>
+            <span>â™¡</span>
+            <span>â™¥</span>
+            <span>â™¡</span>
+        </div>
+
+        <div class="gallery-container">
+
+            <div class="gallery-heading">
+                <p class="gallery-label">
+                    â™¥ J.A.R.V.I.S. MEMORY DATABASE â™¥
+                </p>
+
+                <h1>OUR LITTLE WORLD</h1>
+
+                <p class="gallery-intro">
+                    Some moments become memories.
+                    Some memories become forever.
+                </p>
+            </div>
+
+
+            <!-- CINEMATIC SLIDESHOW -->
+
+            <section id="memorySlideshow" class="memory-slideshow">
+
+                <div class="slideshow-heading">
+                    <p>MEMORY PLAYBACK INITIATED</p>
+                    <h2>A JOURNEY THROUGH OUR MEMORIES</h2>
+                </div>
+
+                <div class="featured-photo-container">
+
+                    <img
+                        id="featuredPhoto"
+                        src="assets/photos/memory1.jpeg"
+                        alt="A special memory"
+                    >
+
+                    <div class="photo-overlay"></div>
+
+                    <div class="slide-counter" id="slideCounter">
+                        1 / 25
+                    </div>
+
+                </div>
+
+                <p class="slide-caption" id="slideCaption">
+                    Every picture holds a little piece of happiness. â¤ï¸
+                </p>
+
+                <div class="slideshow-controls">
+
+                    <button
+                        type="button"
+                        id="prevSlideButton"
+                        class="slide-button"
+                    >
+                        â®
+                    </button>
+
+                    <button
+                        type="button"
+                        id="nextSlideButton"
+                        class="slide-button"
+                    >
+                        â¯
+                    </button>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="skipSlideshowButton"
+                    class="skip-button"
+                >
+                    EXPLORE ALL MEMORIES
+                </button>
+
+            </section>
+
+
+            <!-- COMPLETE PHOTO GALLERY -->
+
+            <section id="fullPhotoGallery" class="full-photo-gallery" hidden>
+
+                <div class="gallery-divider"></div>
+
+                <div class="photo-gallery-heading">
+                    <p>25 MOMENTS â€¢ COUNTLESS FEELINGS</p>
+
+                    <h2>EVERY PICTURE TELLS A STORY</h2>
+
+                    <p>
+                        A collection of moments that deserve
+                        to be remembered forever.
+                    </p>
+                </div>
+
+
+                <div class="photo-grid">
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory1.jpeg" alt="Memory 1">
+                        <figcaption>A beautiful moment â¤ï¸</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory2.jpeg" alt="Memory 2">
+                        <figcaption>You make everything special. ðŸ’—</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory3.jpeg" alt="Memory 3">
+                        <figcaption>My favourite kind of happiness. ðŸŒ¸</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory4.jpeg" alt="Memory 4">
+                        <figcaption>Another moment to treasure. ðŸ’•</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory6.jpeg" alt="Memory 5">
+                        <figcaption>Every picture tells our story. âœ¨</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory7.jpeg" alt="Memory 6">
+                        <figcaption>And many more memories to come. â¤ï¸</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory8.jpeg" alt="Memory 7">
+                        <figcaption>A little moment, a big smile. ðŸ’—</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory9.jpeg" alt="Memory 8">
+                        <figcaption>Happiness looks good on you. ðŸŒ·</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory10.jpeg" alt="Memory 9">
+                        <figcaption>One for the memory books. â¤ï¸</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory11.jpeg" alt="Memory 10">
+                        <figcaption>Moments worth keeping. âœ¨</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory12.jpeg" alt="Memory 11">
+                        <figcaption>A smile to remember. ðŸ’•</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory13.jpeg" alt="Memory 12">
+                        <figcaption>Our memories, our story. ðŸŒ¸</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory14.jpeg" alt="Memory 13">
+                        <figcaption>Little things, lovely memories. â¤ï¸</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory15.jpeg" alt="Memory 14">
+                        <figcaption>A moment frozen in time. ðŸ’—</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory16.jpeg" alt="Memory 15">
+                        <figcaption>Forever a favourite. âœ¨</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory17.jpeg" alt="Memory 16">
+                        <figcaption>Some memories never fade. ðŸŒ·</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory18.jpeg" alt="Memory 17">
+                        <figcaption>A little happiness captured. â¤ï¸</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory19.jpeg" alt="Memory 18">
+                        <figcaption>Beautiful memories, always. ðŸ’•</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory20.jpeg" alt="Memory 19">
+                        <figcaption>Another reason to smile. ðŸ’—</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory21.jpeg" alt="Memory 20">
+                        <figcaption>Saved in my favourite memories. âœ¨</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory22.jpeg" alt="Memory 21">
+                        <figcaption>Moments that mean so much. ðŸŒ¸</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory23.jpeg" alt="Memory 22">
+                        <figcaption>A memory to revisit. â¤ï¸</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory24.jpeg" alt="Memory 23">
+                        <figcaption>More than just a photograph. ðŸ’—</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory25.jpeg" alt="Memory 24">
+                        <figcaption>One more beautiful memory. ðŸ’•</figcaption>
+                    </figure>
+
+                    <figure class="photo-card">
+                        <img src="assets/photos/memory26.jpeg" alt="Memory 25">
+                        <figcaption>To many more memories together. â¤ï¸</figcaption>
+                    </figure>
+
+                </div>
+
+                <div class="gallery-ending">
+                    <p>TO BE CONTINUED...</p>
+                    <h2>THE BEST IS YET TO COME. â¤ï¸</h2>
+                </div>
+
+            </section>
+
+        </div>
+
+        <footer class="gallery-footer">
+            WITH LOVE, ALWAYS
+            <br>
+            PREPARED WITH LOVE BY RITESH
+        </footer>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <!-- ACT 4: THE SECRET SURPRISE -->
+<section id="secretSurprise" class="secret-surprise" hidden>
+    <div class="secret-container">
+        <div class="secret-label">J.A.R.V.I.S. // CLASSIFIED TRANSMISSION</div>
+        <div class="secret-alert">âš  UNAUTHORIZED LEVEL OF CUTENESS DETECTED âš </div>
+        <p class="secret-intro">Palak, one more thing before you proceed...</p>
+        <div class="secret-heart" aria-label="Glowing heart">â¤</div>
+        <div class="secret-message">
+            <p class="secret-kicker">A PERSONAL MESSAGE FROM RITESH</p>
+            <h2>YOU ARE MY FAVOURITE PERSON.</h2>
+            <p>Out of all the beautiful things life could have given me, getting to know you is one of my favourites.</p>
+            <p>You make ordinary moments feel special, smiles come a little easier, and life a whole lot more beautiful.</p>
+            <p class="secret-tease">And yes, Bhabhi... Boss Ritesh is definitely lucky. Please don't let him become too proud after hearing this.</p>
+            <p class="secret-signature">With lots of love â€” Ritesh â¤</p>
+        </div>
+        <button id="secretContinueButton" class="secret-continue" type="button">
+            CONTINUE TO THE NEXT SURPRISE <span>âžœ</span>
+        </button>
+    </div>
+</section>
+
+<!-- ACT 5: VIDEO FINALE -->
+<section id="videoFinale" class="video-finale" hidden>
+    <div class="finale-container">
+        <p class="finale-label">J.A.R.V.I.S. // FINAL TRANSMISSION</p>
+        <h2>ONE LAST SURPRISE, PALAK.</h2>
+        <p>This one is especially for you. â¤</p>
+        <video id="finaleVideo" controls playsinline preload="metadata" muted>
+            <source src="assets/videos/USS_22sec.mp4" type="video/mp4">
+            Your browser does not support this video.
+        </video>
+        <p class="finale-caption">Some moments deserve to be remembered forever.</p>
+    </div>
+</section>
+<section id="lastTransmission" class="last-transmission" hidden>
+    <div class="last-hearts" aria-hidden="true">
+        <span>Ã¢â„¢Â¥</span><span>Ã¢â„¢Â¡</span><span>Ã¢â„¢Â¥</span><span>Ã¢â„¢Â¡</span>
+        <span>Ã¢â„¢Â¥</span><span>Ã¢â„¢Â¡</span><span>Ã¢â„¢Â¥</span><span>Ã¢â„¢Â¡</span>
+    </div>
+
+    <div class="last-content">
+        <p class="last-label">RITESH INDUSTRIES // FINAL TRANSMISSION</p>
+
+        <div class="last-reactor" aria-label="JARVIS reactor">
+            <div class="last-ring last-ring-one"></div>
+            <div class="last-ring last-ring-two"></div>
+            <div class="last-ring last-ring-three"></div>
+            <div class="last-core">J</div>
+        </div>
+
+        <h1>ONE LAST MESSAGE</h1>
+
+        <article class="last-message jarvis-last-message">
+            <p class="last-speaker">A MESSAGE FROM J.A.R.V.I.S.</p>
+            <h2>Mission Accomplished, Bhabhi!</h2>
+            <p>I hope this little surprise brought a beautiful smile to your face. Boss Ritesh has one final message for you.</p>
+        </article>
+
+        <div class="last-divider">Ã¢â„¢Â¥</div>
+
+        <article class="last-message ritesh-last-message">
+            <p class="last-speaker">A PERSONAL MESSAGE FROM RITESH</p>
+            <h2>Happy Birthday, Palak! &#10084;</h2>
+            <p>Keep smiling, keep shining, and never stop being the wonderful person you are. Lots of love!</p>
+            <p class="last-signature">With love, Ritesh &#10084;</p>
+        </article>
+
+        <p class="last-footer">END OF TRANSMISSION // MADE WITH LOVE</p>
+    </div>
+</section>
+<script src="js/script.js"></script>
+
+</body>
+</html>
+```
